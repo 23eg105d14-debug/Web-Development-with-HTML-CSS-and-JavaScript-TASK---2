@@ -1,0 +1,69 @@
+.contact-box {
+    background: #f0f8ff;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 500px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 15px;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: -5px;
+}
+
+
+.grid-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.grid-item {
+    background: #d4f5e9;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+.todo-container {
+    margin-top: 20px;
+    max-width: 500px;
+}
+
+#taskInput {
+    padding: 10px;
+    width: 70%;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+.task {
+    background: #e9f9ff;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.task button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+

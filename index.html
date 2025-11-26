@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 – Intermediate Web Development</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Welcome to Web Development</h1>
+    <p>This is a simple webpage created for Task 1.</p>
+
+    <img src="https://picsum.photos/600/300" alt="Sample Image">
+
+    <button onclick="showAlert()">Click Me</button>
+
+    <hr>
+
+   
+
+    <h2>Contact Form</h2>
+
+    <form id="contactForm" class="contact-box">
+        <input type="text" id="name" placeholder="Enter your name">
+        <p class="error" id="nameError"></p>
+
+        <input type="email" id="email" placeholder="Enter your email">
+        <p class="error" id="emailError"></p>
+
+        <textarea id="message" placeholder="Enter your message"></textarea>
+        <p class="error" id="msgError"></p>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <hr>
+
+    <h2>Responsive Grid Layout</h2>
+
+    <div class="grid-box">
+        <div class="grid-item">One</div>
+        <div class="grid-item">Two</div>
+        <div class="grid-item">Three</div>
+        <div class="grid-item">Four</div>
+    </div>
+
+    <hr>
+
+    <h2>Dynamic To-Do List</h2>
+
+    <div class="todo-container">
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button onclick="addTask()">Add Task</button>
+
+        <div id="taskList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
